@@ -1,0 +1,13 @@
+{
+  "name": "YOUR_NAME",
+  "email": "YOUR_EMAIL",
+  "country": "India",
+  "country_code": "in",
+  "locations": ["india", "remote", "worldwide", "anywhere"],
+  "max_years": 2,
+  "keywords": ["AI engineer", "full stack", "python developer", "software engineer"],
+  "title_include": ["\\bAI\\b", "software", "full.?stack", "backend", "front.?end", "developer", "\\bLLM"],
+  "title_exclude": ["senior", "\\bsr\\b", "staff", "principal", "\\blead\\b", "manager", "director", "head of", "architect", "intern\\b"],
+  "submit": "ask",
+  "batch": 10
+}

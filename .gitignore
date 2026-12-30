@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+# Private job data never belongs here
+tracker.xlsx
+Applications/
+TODO.md
+*.pdf
+/config.json
+/facts.md
+/resume.html

@@ -1,0 +1,8 @@
+{
+  "name": "apply-job-automator",
+  "version": "1.0.0",
+  "description": "Find jobs, tailor your resume, fill application forms in your own Chrome, and track it all in Excel.",
+  "author": { "name": "Shashvat Singh", "url": "https://github.com/shashvatdev" },
+  "repository": "https://github.com/shashvatdev/apply-job-automator",
+  "license": "MIT"
+}

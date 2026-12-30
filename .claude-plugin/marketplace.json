@@ -1,0 +1,8 @@
+{
+  "name": "apply-job-automator",
+  "description": "Job application skill for Claude Code",
+  "owner": { "name": "Shashvat Singh" },
+  "plugins": [
+    { "name": "apply-job-automator", "source": "./", "description": "Find jobs, tailor your resume, fill application forms in your own Chrome, and track it all in Excel." }
+  ]
+}
